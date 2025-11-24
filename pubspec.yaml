@@ -1,0 +1,49 @@
+name: residence_front
+description: "Application de gestion de résidence avec authentification"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # HTTP & API (OK)
+  http: ^1.1.0
+  dio: ^5.4.0
+
+  # State management (OK)
+  provider: ^6.1.1
+
+  # Local storage (OK)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  cryptography: ^2.7.0
+  shared_preferences: ^2.2.0
+
+  # JSON (OK)
+  json_annotation: ^4.9.0
+
+  # Date (OK)
+  intl: ^0.19.0
+
+  # UI (OK)
+  flutter_slidable: ^3.1.0
+  shimmer: ^3.0.0
+  font_awesome_flutter: ^10.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.9
+  json_serializable: ^6.8.0
+
+flutter:
+  uses-material-design: true
+
